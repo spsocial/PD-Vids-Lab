@@ -1,9 +1,15 @@
 {
-  "latest": "1.0.15",
-  "releaseDate": "2026-11-21",
-  "downloadUrl": "https://github.com/spsocial/PD-Vids-Lab/releases/download/v1.0.15/PD-Vids-Lab-v1.0.15.zip",
-  "changelog": "🩹 แนบรูปรองรับหน้า Google Vids แบบใหม่ (บางบัญชีได้ปุ่มแนบรูปชื่อต่างกัน) · ถ้ายังหาไม่เจอ ข้อความแจ้งจะบอกชื่อปุ่มที่เห็นในหน้า",
+  "latest": "1.0.16",
+  "releaseDate": "2026-12-17",
+  "downloadUrl": "https://github.com/spsocial/PD-Vids-Lab/releases/download/v1.0.16/PD-Vids-Lab-v1.0.16.zip",
+  "changelog": "🩹 โพสต์ TikTok หน้าภาษาไทย: บอทไปเปิดสวิตช์ 'เผยแพร่เนื้อหาโพสต์' แทน 'สร้างโดย AI' ทำให้กดโพสต์/ตั้งเวลาไม่ไป — แก้แล้ว · ถ้าหน้า Google Vids เป็นภาษาไทย บอทบอกชัดให้เปลี่ยนเป็นภาษาอังกฤษ",
   "versions": [
+    {
+      "version": "1.0.16",
+      "date": "2026-12-17",
+      "changelog": "🩹 โพสต์ TikTok หน้าภาษาไทย: บอทไปเปิดสวิตช์ 'เผยแพร่เนื้อหาโพสต์' แทน 'สร้างโดย AI' ทำให้กดโพสต์/ตั้งเวลาไม่ไป — แก้แล้ว · ถ้าหน้า Google Vids เป็นภาษาไทย บอทบอกชัดให้เปลี่ยนเป็นภาษาอังกฤษ",
+      "downloadUrl": "https://github.com/spsocial/PD-Vids-Lab/releases/download/v1.0.16/PD-Vids-Lab-v1.0.16.zip"
+    },
     {
       "version": "1.0.15",
       "date": "2026-11-21",
