@@ -1,9 +1,15 @@
 {
-  "latest": "1.0.16",
-  "releaseDate": "2026-12-17",
-  "downloadUrl": "https://github.com/spsocial/PD-Vids-Lab/releases/download/v1.0.16/PD-Vids-Lab-v1.0.16.zip",
-  "changelog": "🩹 โพสต์ TikTok หน้าภาษาไทย: บอทไปเปิดสวิตช์ 'เผยแพร่เนื้อหาโพสต์' แทน 'สร้างโดย AI' ทำให้กดโพสต์/ตั้งเวลาไม่ไป — แก้แล้ว · ถ้าหน้า Google Vids เป็นภาษาไทย บอทบอกชัดให้เปลี่ยนเป็นภาษาอังกฤษ",
+  "latest": "1.0.17",
+  "releaseDate": "2026-12-18",
+  "downloadUrl": "https://github.com/spsocial/PD-Vids-Lab/releases/download/v1.0.17/PD-Vids-Lab-v1.0.17.zip",
+  "changelog": "🖼️ แนบรูปไม่ติดตั้งแต่คลิปที่ 2: คลิปแรกผ่าน แต่คลิปถัดไปขึ้น 'แนบรูปที่ 1 ไม่ติด' ทั้งที่รูปติดแล้ว (ป้ายรูปของคลิปก่อนค้างบนหน้า ทำให้นับผิด) — แก้แล้ว นับเฉพาะในกล่องพรอมต์",
   "versions": [
+    {
+      "version": "1.0.17",
+      "date": "2026-12-18",
+      "changelog": "🖼️ แนบรูปไม่ติดตั้งแต่คลิปที่ 2: คลิปแรกผ่าน แต่คลิปถัดไปขึ้น 'แนบรูปที่ 1 ไม่ติด' ทั้งที่รูปติดแล้ว (ป้ายรูปของคลิปก่อนค้างบนหน้า ทำให้นับผิด) — แก้แล้ว นับเฉพาะในกล่องพรอมต์",
+      "downloadUrl": "https://github.com/spsocial/PD-Vids-Lab/releases/download/v1.0.17/PD-Vids-Lab-v1.0.17.zip"
+    },
     {
       "version": "1.0.16",
       "date": "2026-12-17",
