@@ -1,9 +1,15 @@
 {
-  "latest": "1.0.18",
+  "latest": "1.0.19",
   "releaseDate": "2026-12-20",
-  "downloadUrl": "https://github.com/spsocial/PD-Vids-Lab/releases/download/v1.0.18/PD-Vids-Lab-v1.0.18.zip",
-  "changelog": "🎞️ ต่อฉาก 3-4 ได้แล้ว — เดิมฉาก 3 ขึ้น 'หาปุ่มสร้าง (ลูกศร) ไม่เจอ' (กล่องพรอมต์ Google Vids หุบเอง) และ Google Vids ต่อคลิปแบบ Extend ได้สูงสุด 20 วิ · ตอนนี้ฉาก 3 ขึ้นไปบอทเริ่มคลิปใหม่จากเฟรมสุดท้ายของฉากก่อน แล้วรวมเป็นคลิปเดียวให้ (3 ฉาก ≈ 30 วิ ภาพต่อเนื่อง)",
+  "downloadUrl": "https://github.com/spsocial/PD-Vids-Lab/releases/download/v1.0.19/PD-Vids-Lab-v1.0.19.zip",
+  "changelog": "🖼️ คิวหลายสินค้า: แนบรูปไม่ติดครั้งหนึ่งแล้วสินค้าที่เหลือไม่ติดตามกันหมด — ตอนนี้แนบไม่ติด ระบบเปิดไฟล์ Google Vids ใหม่แล้วลองอีกครั้งให้เอง",
   "versions": [
+    {
+      "version": "1.0.19",
+      "date": "2026-12-20",
+      "changelog": "🖼️ คิวหลายสินค้า: แนบรูปไม่ติดครั้งหนึ่งแล้วสินค้าที่เหลือไม่ติดตามกันหมด — ตอนนี้แนบไม่ติด ระบบเปิดไฟล์ Google Vids ใหม่แล้วลองอีกครั้งให้เอง",
+      "downloadUrl": "https://github.com/spsocial/PD-Vids-Lab/releases/download/v1.0.19/PD-Vids-Lab-v1.0.19.zip"
+    },
     {
       "version": "1.0.18",
       "date": "2026-12-20",
