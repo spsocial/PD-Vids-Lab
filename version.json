@@ -1,9 +1,15 @@
 {
-  "latest": "1.0.19",
-  "releaseDate": "2026-12-20",
-  "downloadUrl": "https://github.com/spsocial/PD-Vids-Lab/releases/download/v1.0.19/PD-Vids-Lab-v1.0.19.zip",
-  "changelog": "🖼️ คิวหลายสินค้า: แนบรูปไม่ติดครั้งหนึ่งแล้วสินค้าที่เหลือไม่ติดตามกันหมด — ตอนนี้แนบไม่ติด ระบบเปิดไฟล์ Google Vids ใหม่แล้วลองอีกครั้งให้เอง",
+  "latest": "1.0.20",
+  "releaseDate": "2026-12-21",
+  "downloadUrl": "https://github.com/spsocial/PD-Vids-Lab/releases/download/v1.0.20/PD-Vids-Lab-v1.0.20.zip",
+  "changelog": "📂💾 นำเข้า/ส่งออกคิวสินค้าเป็นไฟล์ .json (ปุ่มข้าง 'ดึงสินค้าจาก TikTok') — เก็บคิวไว้ใช้ใหม่/ย้ายเครื่องได้ · ไฟล์สินค้าที่ส่งออกจาก PD App ก็นำเข้าได้",
   "versions": [
+    {
+      "version": "1.0.20",
+      "date": "2026-12-21",
+      "changelog": "📂💾 นำเข้า/ส่งออกคิวสินค้าเป็นไฟล์ .json (ปุ่มข้าง 'ดึงสินค้าจาก TikTok') — เก็บคิวไว้ใช้ใหม่/ย้ายเครื่องได้ · ไฟล์สินค้าที่ส่งออกจาก PD App ก็นำเข้าได้",
+      "downloadUrl": "https://github.com/spsocial/PD-Vids-Lab/releases/download/v1.0.20/PD-Vids-Lab-v1.0.20.zip"
+    },
     {
       "version": "1.0.19",
       "date": "2026-12-20",
